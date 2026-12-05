@@ -2,43 +2,43 @@
   {
     "Município": "Alagoinhas",
     "Combustível": "Diesel",
-    "Data": "2026-11-25",
-    "Preço": 6.69
+    "Data": "2026-12-01",
+    "Preço": 6.4
   },
   {
     "Município": "Alagoinhas",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-25",
-    "Preço": 6.79
+    "Data": "2026-12-01",
+    "Preço": 6.45
   },
   {
     "Município": "Alagoinhas",
     "Combustível": "Etanol",
-    "Data": "2026-11-25",
+    "Data": "2026-12-01",
     "Preço": 4.13
   },
   {
     "Município": "Alagoinhas",
     "Combustível": "Gasolina",
-    "Data": "2026-11-25",
-    "Preço": 6.13
+    "Data": "2026-12-01",
+    "Preço": 6.11
   },
   {
     "Município": "Alagoinhas",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-25",
-    "Preço": 6.13
+    "Data": "2026-12-01",
+    "Preço": 6.11
   },
   {
     "Município": "Alagoinhas",
     "Combustível": "GLP",
-    "Data": "2026-11-25",
+    "Data": "2026-12-01",
     "Preço": 113.99
   },
   {
     "Município": "Alagoinhas",
     "Combustível": "GNV",
-    "Data": "2026-11-25",
+    "Data": "2026-12-01",
     "Preço": 4.69
   },
   {
@@ -50,74 +50,74 @@
   {
     "Município": "Aracaju",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-19",
-    "Preço": 7.09
+    "Data": "2026-12-02",
+    "Preço": 6.77
   },
   {
     "Município": "Aracaju",
     "Combustível": "Etanol",
-    "Data": "2026-11-25",
-    "Preço": 5.15
+    "Data": "2026-12-02",
+    "Preço": 5.1
   },
   {
     "Município": "Aracaju",
     "Combustível": "Gasolina",
-    "Data": "2026-11-25",
-    "Preço": 6.89
+    "Data": "2026-12-02",
+    "Preço": 6.82
   },
   {
     "Município": "Aracaju",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-25",
-    "Preço": 7.09
+    "Data": "2026-12-02",
+    "Preço": 6.82
   },
   {
     "Município": "Aracaju",
     "Combustível": "GLP",
-    "Data": "2026-11-25",
-    "Preço": 114.9
+    "Data": "2026-12-02",
+    "Preço": 100
   },
   {
     "Município": "Aracaju",
     "Combustível": "GNV",
-    "Data": "2026-11-25",
+    "Data": "2026-12-02",
     "Preço": 4.75
   },
   {
     "Município": "Arapiraca",
     "Combustível": "Diesel",
-    "Data": "2026-11-25",
+    "Data": "2026-11-30",
     "Preço": 7.59
   },
   {
     "Município": "Arapiraca",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-25",
-    "Preço": 7.18
+    "Data": "2026-12-01",
+    "Preço": 7.69
   },
   {
     "Município": "Arapiraca",
     "Combustível": "Etanol",
-    "Data": "2026-11-25",
-    "Preço": 4.58
+    "Data": "2026-12-01",
+    "Preço": 4.79
   },
   {
     "Município": "Arapiraca",
     "Combustível": "Gasolina",
-    "Data": "2026-11-25",
-    "Preço": 6.08
+    "Data": "2026-12-01",
+    "Preço": 6.39
   },
   {
     "Município": "Arapiraca",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-25",
-    "Preço": 6.08
+    "Data": "2026-12-01",
+    "Preço": 6.49
   },
   {
     "Município": "Arapiraca",
     "Combustível": "GLP",
-    "Data": "2026-11-27",
-    "Preço": 101.99
+    "Data": "2026-12-01",
+    "Preço": 105
   },
   {
     "Município": "Arapiraca",
@@ -128,451 +128,457 @@
   {
     "Município": "Barreiras",
     "Combustível": "Diesel",
-    "Data": "2026-11-26",
-    "Preço": 7.69
+    "Data": "2026-12-02",
+    "Preço": 6.9
   },
   {
     "Município": "Barreiras",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-25",
-    "Preço": 7.19
+    "Data": "2026-12-02",
+    "Preço": 6.9
   },
   {
     "Município": "Barreiras",
     "Combustível": "Etanol",
-    "Data": "2026-11-26",
-    "Preço": 4.15
+    "Data": "2026-12-02",
+    "Preço": 4.14
   },
   {
     "Município": "Barreiras",
     "Combustível": "Gasolina",
-    "Data": "2026-11-26",
-    "Preço": 6.78
+    "Data": "2026-12-02",
+    "Preço": 6.57
   },
   {
     "Município": "Barreiras",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-26",
-    "Preço": 6.83
+    "Data": "2026-12-02",
+    "Preço": 6.59
   },
   {
     "Município": "Barreiras",
     "Combustível": "GLP",
-    "Data": "2026-11-26",
+    "Data": "2026-12-03",
     "Preço": 135
   },
   {
     "Município": "Brumado",
     "Combustível": "Diesel",
-    "Data": "2026-11-23",
-    "Preço": 7.1
+    "Data": "2026-12-02",
+    "Preço": 6.89
   },
   {
     "Município": "Brumado",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-23",
-    "Preço": 7.15
+    "Data": "2026-12-02",
+    "Preço": 6.99
   },
   {
     "Município": "Brumado",
     "Combustível": "Etanol",
-    "Data": "2026-11-23",
+    "Data": "2026-12-02",
     "Preço": 4.59
   },
   {
     "Município": "Brumado",
     "Combustível": "Gasolina",
-    "Data": "2026-11-23",
-    "Preço": 6.49
-  },
-  {
-    "Município": "Brumado",
-    "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-23",
+    "Data": "2026-12-02",
     "Preço": 6.59
   },
   {
     "Município": "Brumado",
+    "Combustível": "Gasolina aditivada",
+    "Data": "2026-12-01",
+    "Preço": 6.49
+  },
+  {
+    "Município": "Brumado",
     "Combustível": "GLP",
-    "Data": "2026-11-23",
+    "Data": "2026-12-01",
     "Preço": 115
   },
   {
     "Município": "Caetite",
     "Combustível": "Diesel",
-    "Data": "2026-11-25",
-    "Preço": 7.69
+    "Data": "2026-12-01",
+    "Preço": 7.68
   },
   {
     "Município": "Caetite",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-25",
-    "Preço": 7.79
+    "Data": "2026-12-01",
+    "Preço": 7.78
   },
   {
     "Município": "Caetite",
     "Combustível": "Etanol",
-    "Data": "2026-11-25",
-    "Preço": 4.69
+    "Data": "2026-12-01",
+    "Preço": 4.68
   },
   {
     "Município": "Caetite",
     "Combustível": "Gasolina",
-    "Data": "2026-11-25",
-    "Preço": 6.89
+    "Data": "2026-12-01",
+    "Preço": 6.88
   },
   {
     "Município": "Caetite",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-25",
+    "Data": "2026-12-01",
     "Preço": 6.89
   },
   {
     "Município": "Caetite",
     "Combustível": "GLP",
-    "Data": "2026-11-25",
-    "Preço": 110
+    "Data": "2026-12-01",
+    "Preço": 115
   },
   {
     "Município": "Delmiro Gouveia",
     "Combustível": "Diesel",
-    "Data": "2026-11-23",
+    "Data": "2026-11-30",
     "Preço": 7.99
   },
   {
     "Município": "Delmiro Gouveia",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-23",
+    "Data": "2026-11-30",
     "Preço": 7.94
   },
   {
     "Município": "Delmiro Gouveia",
     "Combustível": "Etanol",
-    "Data": "2026-11-23",
+    "Data": "2026-11-30",
     "Preço": 4.88
   },
   {
     "Município": "Delmiro Gouveia",
     "Combustível": "Gasolina",
-    "Data": "2026-11-23",
+    "Data": "2026-11-30",
     "Preço": 7.32
   },
   {
     "Município": "Delmiro Gouveia",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-23",
+    "Data": "2026-11-30",
     "Preço": 7.32
   },
   {
     "Município": "Delmiro Gouveia",
     "Combustível": "GLP",
-    "Data": "2026-11-23",
+    "Data": "2026-11-30",
     "Preço": 100
   },
   {
     "Município": "Eunapolis",
     "Combustível": "Diesel",
-    "Data": "2026-11-26",
-    "Preço": 7.5
+    "Data": "2026-12-03",
+    "Preço": 7.47
   },
   {
     "Município": "Eunapolis",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-26",
-    "Preço": 7.65
+    "Data": "2026-12-03",
+    "Preço": 7.49
   },
   {
     "Município": "Eunapolis",
     "Combustível": "Etanol",
-    "Data": "2026-11-26",
-    "Preço": 4.85
+    "Data": "2026-12-03",
+    "Preço": 4.82
   },
   {
     "Município": "Eunapolis",
     "Combustível": "Gasolina",
-    "Data": "2026-11-26",
-    "Preço": 6.74
+    "Data": "2026-12-03",
+    "Preço": 6.72
   },
   {
     "Município": "Eunapolis",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-26",
-    "Preço": 6.74
+    "Data": "2026-12-03",
+    "Preço": 6.72
   },
   {
     "Município": "Eunapolis",
     "Combustível": "GLP",
-    "Data": "2026-11-26",
-    "Preço": 110
+    "Data": "2026-12-03",
+    "Preço": 100
+  },
+  {
+    "Município": "Eunapolis",
+    "Combustível": "GNV",
+    "Data": "2026-12-03",
+    "Preço": 4.29
   },
   {
     "Município": "Feira De Santana",
     "Combustível": "Diesel",
-    "Data": "2026-11-26",
-    "Preço": 6.59
+    "Data": "2026-12-03",
+    "Preço": 6.22
   },
   {
     "Município": "Feira De Santana",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-26",
-    "Preço": 6.69
+    "Data": "2026-12-03",
+    "Preço": 6.25
   },
   {
     "Município": "Feira De Santana",
     "Combustível": "Etanol",
-    "Data": "2026-11-26",
-    "Preço": 4.19
+    "Data": "2026-12-03",
+    "Preço": 3.99
   },
   {
     "Município": "Feira De Santana",
     "Combustível": "Gasolina",
-    "Data": "2026-11-26",
-    "Preço": 5.99
+    "Data": "2026-12-03",
+    "Preço": 5.88
   },
   {
     "Município": "Feira De Santana",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-26",
-    "Preço": 5.99
+    "Data": "2026-12-03",
+    "Preço": 5.89
   },
   {
     "Município": "Feira De Santana",
     "Combustível": "GLP",
-    "Data": "2026-11-12",
+    "Data": "2026-12-03",
     "Preço": 99.99
   },
   {
     "Município": "Feira De Santana",
     "Combustível": "GNV",
-    "Data": "2026-11-12",
+    "Data": "2026-12-03",
     "Preço": 4.79
   },
   {
     "Município": "Guanambi",
     "Combustível": "Diesel",
-    "Data": "2026-11-23",
-    "Preço": 7.2
+    "Data": "2026-11-30",
+    "Preço": 6.95
   },
   {
     "Município": "Guanambi",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-23",
-    "Preço": 7.3
+    "Data": "2026-11-30",
+    "Preço": 6.99
   },
   {
     "Município": "Guanambi",
     "Combustível": "Etanol",
-    "Data": "2026-11-23",
-    "Preço": 4.33
+    "Data": "2026-11-30",
+    "Preço": 4.29
   },
   {
     "Município": "Guanambi",
     "Combustível": "Gasolina",
-    "Data": "2026-11-23",
-    "Preço": 6.59
+    "Data": "2026-11-30",
+    "Preço": 6.49
   },
   {
     "Município": "Guanambi",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-23",
+    "Data": "2026-11-30",
     "Preço": 6.59
   },
   {
     "Município": "Guanambi",
     "Combustível": "GLP",
-    "Data": "2026-11-23",
+    "Data": "2026-11-30",
     "Preço": 110
   },
   {
     "Município": "Ilheus",
     "Combustível": "Diesel",
-    "Data": "2026-11-26",
-    "Preço": 7.95
+    "Data": "2026-11-30",
+    "Preço": 7.93
   },
   {
     "Município": "Ilheus",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-26",
-    "Preço": 7.99
+    "Data": "2026-11-30",
+    "Preço": 7.97
   },
   {
     "Município": "Ilheus",
     "Combustível": "Etanol",
-    "Data": "2026-11-26",
+    "Data": "2026-11-30",
     "Preço": 4.67
   },
   {
     "Município": "Ilheus",
     "Combustível": "Gasolina",
-    "Data": "2026-11-26",
+    "Data": "2026-11-30",
     "Preço": 6.77
   },
   {
     "Município": "Ilheus",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-26",
+    "Data": "2026-11-30",
     "Preço": 6.77
   },
   {
     "Município": "Ilheus",
     "Combustível": "GLP",
-    "Data": "2026-11-19",
+    "Data": "2026-11-30",
     "Preço": 130
   },
   {
     "Município": "Ilheus",
     "Combustível": "GNV",
-    "Data": "2026-11-19",
+    "Data": "2026-11-30",
     "Preço": 5.43
   },
   {
     "Município": "Ipira",
     "Combustível": "Diesel",
-    "Data": "2026-11-26",
-    "Preço": 6.89
+    "Data": "2026-12-03",
+    "Preço": 6.7
   },
   {
     "Município": "Ipira",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-26",
+    "Data": "2026-12-03",
     "Preço": 6.99
   },
   {
     "Município": "Ipira",
     "Combustível": "Etanol",
-    "Data": "2026-11-26",
+    "Data": "2026-12-03",
     "Preço": 4.15
   },
   {
     "Município": "Ipira",
     "Combustível": "Gasolina",
-    "Data": "2026-11-26",
-    "Preço": 6.19
+    "Data": "2026-12-03",
+    "Preço": 5.87
   },
   {
     "Município": "Ipira",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-26",
-    "Preço": 6.19
+    "Data": "2026-12-03",
+    "Preço": 6.07
   },
   {
     "Município": "Ipira",
     "Combustível": "GLP",
-    "Data": "2026-11-26",
-    "Preço": 98
+    "Data": "2026-12-03",
+    "Preço": 115
   },
   {
     "Município": "Irece",
     "Combustível": "Diesel",
-    "Data": "2026-11-26",
-    "Preço": 7.65
+    "Data": "2026-12-03",
+    "Preço": 7.59
   },
   {
     "Município": "Irece",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-26",
-    "Preço": 7.75
+    "Data": "2026-12-03",
+    "Preço": 7.59
   },
   {
     "Município": "Irece",
     "Combustível": "Etanol",
-    "Data": "2026-11-26",
-    "Preço": 4.39
+    "Data": "2026-12-03",
+    "Preço": 4.35
   },
   {
     "Município": "Irece",
     "Combustível": "Gasolina",
-    "Data": "2026-11-26",
-    "Preço": 6.55
+    "Data": "2026-12-03",
+    "Preço": 6.44
   },
   {
     "Município": "Irece",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-26",
-    "Preço": 6.6
+    "Data": "2026-12-03",
+    "Preço": 6.48
   },
   {
     "Município": "Irece",
     "Combustível": "GLP",
-    "Data": "2026-11-26",
-    "Preço": 125
+    "Data": "2026-12-03",
+    "Preço": 129
   },
   {
     "Município": "Itabaiana",
     "Combustível": "Diesel",
-    "Data": "2026-11-23",
-    "Preço": 6.9
+    "Data": "2026-12-02",
+    "Preço": 6.69
   },
   {
     "Município": "Itabaiana",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-23",
-    "Preço": 6.98
+    "Data": "2026-12-02",
+    "Preço": 6.77
   },
   {
     "Município": "Itabaiana",
     "Combustível": "Etanol",
-    "Data": "2026-11-23",
+    "Data": "2026-12-02",
     "Preço": 5.29
   },
   {
     "Município": "Itabaiana",
     "Combustível": "Gasolina",
-    "Data": "2026-11-23",
-    "Preço": 6.79
+    "Data": "2026-12-02",
+    "Preço": 6.7
   },
   {
     "Município": "Itabaiana",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-23",
-    "Preço": 6.79
+    "Data": "2026-12-02",
+    "Preço": 6.7
   },
   {
     "Município": "Itabaiana",
     "Combustível": "GLP",
-    "Data": "2026-11-26",
-    "Preço": 115
+    "Data": "2026-12-02",
+    "Preço": 109.99
   },
   {
     "Município": "Itabuna",
     "Combustível": "Diesel",
-    "Data": "2026-11-27",
-    "Preço": 7.39
+    "Data": "2026-12-04",
+    "Preço": 6.55
   },
   {
     "Município": "Itabuna",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-27",
-    "Preço": 6.93
+    "Data": "2026-12-04",
+    "Preço": 6.59
   },
   {
     "Município": "Itabuna",
     "Combustível": "Etanol",
-    "Data": "2026-11-27",
-    "Preço": 4.59
+    "Data": "2026-12-04",
+    "Preço": 4.39
   },
   {
     "Município": "Itabuna",
     "Combustível": "Gasolina",
-    "Data": "2026-11-27",
-    "Preço": 6.53
+    "Data": "2026-12-04",
+    "Preço": 6.49
   },
   {
     "Município": "Itabuna",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-27",
-    "Preço": 6.63
+    "Data": "2026-12-04",
+    "Preço": 6.49
   },
   {
     "Município": "Itabuna",
     "Combustível": "GLP",
-    "Data": "2026-11-24",
+    "Data": "2026-12-04",
     "Preço": 110
   },
   {
     "Município": "Itabuna",
     "Combustível": "GNV",
-    "Data": "2026-11-20",
+    "Data": "2026-12-04",
     "Preço": 5.2
   },
   {
@@ -584,19 +590,19 @@
   {
     "Município": "Itamaraju",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-26",
+    "Data": "2026-12-03",
     "Preço": 7.89
   },
   {
     "Município": "Itamaraju",
     "Combustível": "Etanol",
-    "Data": "2026-11-26",
+    "Data": "2026-12-03",
     "Preço": 4.99
   },
   {
     "Município": "Itamaraju",
     "Combustível": "Gasolina",
-    "Data": "2026-11-26",
+    "Data": "2026-12-03",
     "Preço": 6.99
   },
   {
@@ -608,7 +614,7 @@
   {
     "Município": "Itamaraju",
     "Combustível": "GLP",
-    "Data": "2026-11-26",
+    "Data": "2026-12-03",
     "Preço": 100
   },
   {
@@ -650,146 +656,146 @@
   {
     "Município": "Jaguaquara",
     "Combustível": "Diesel",
-    "Data": "2026-11-24",
+    "Data": "2026-11-30",
     "Preço": 6.75
   },
   {
     "Município": "Jaguaquara",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-24",
+    "Data": "2026-11-30",
     "Preço": 6.85
   },
   {
     "Município": "Jaguaquara",
     "Combustível": "Etanol",
-    "Data": "2026-11-24",
-    "Preço": 4.35
+    "Data": "2026-11-30",
+    "Preço": 4.22
   },
   {
     "Município": "Jaguaquara",
     "Combustível": "Gasolina",
-    "Data": "2026-11-24",
+    "Data": "2026-11-30",
     "Preço": 6.19
   },
   {
     "Município": "Jaguaquara",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-24",
+    "Data": "2026-11-30",
     "Preço": 6.89
   },
   {
     "Município": "Jaguaquara",
     "Combustível": "GLP",
-    "Data": "2026-11-25",
-    "Preço": 120
+    "Data": "2026-11-30",
+    "Preço": 110
   },
   {
     "Município": "Jequie",
     "Combustível": "Diesel",
-    "Data": "2026-11-24",
-    "Preço": 7.39
+    "Data": "2026-11-30",
+    "Preço": 6.89
   },
   {
     "Município": "Jequie",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-24",
-    "Preço": 7.49
+    "Data": "2026-11-30",
+    "Preço": 6.9
   },
   {
     "Município": "Jequie",
     "Combustível": "Etanol",
-    "Data": "2026-11-24",
+    "Data": "2026-11-30",
     "Preço": 4.15
   },
   {
     "Município": "Jequie",
     "Combustível": "Gasolina",
-    "Data": "2026-11-24",
+    "Data": "2026-11-30",
     "Preço": 6.45
   },
   {
     "Município": "Jequie",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-24",
+    "Data": "2026-11-30",
     "Preço": 6.45
   },
   {
     "Município": "Jequie",
     "Combustível": "GLP",
-    "Data": "2026-11-24",
+    "Data": "2026-11-30",
     "Preço": 109.99
   },
   {
     "Município": "Juazeiro",
     "Combustível": "Diesel",
-    "Data": "2026-11-25",
-    "Preço": 6.63
+    "Data": "2026-12-03",
+    "Preço": 6.54
   },
   {
     "Município": "Juazeiro",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-25",
-    "Preço": 6.65
+    "Data": "2026-12-03",
+    "Preço": 6.6
   },
   {
     "Município": "Juazeiro",
     "Combustível": "Etanol",
-    "Data": "2026-11-25",
+    "Data": "2026-12-03",
     "Preço": 4.55
   },
   {
     "Município": "Juazeiro",
     "Combustível": "Gasolina",
-    "Data": "2026-11-25",
-    "Preço": 6.69
+    "Data": "2026-12-03",
+    "Preço": 6.55
   },
   {
     "Município": "Juazeiro",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-25",
+    "Data": "2026-12-03",
     "Preço": 7.09
   },
   {
     "Município": "Juazeiro",
     "Combustível": "GLP",
-    "Data": "2026-11-24",
+    "Data": "2026-12-03",
     "Preço": 110
   },
   {
     "Município": "Lagarto",
     "Combustível": "Diesel",
-    "Data": "2026-11-24",
-    "Preço": 6.9
+    "Data": "2026-12-03",
+    "Preço": 6.68
   },
   {
     "Município": "Lagarto",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-24",
-    "Preço": 6.98
+    "Data": "2026-12-03",
+    "Preço": 6.77
   },
   {
     "Município": "Lagarto",
     "Combustível": "Etanol",
-    "Data": "2026-11-24",
-    "Preço": 4.99
+    "Data": "2026-12-03",
+    "Preço": 4.88
   },
   {
     "Município": "Lagarto",
     "Combustível": "Gasolina",
-    "Data": "2026-11-24",
-    "Preço": 6.79
+    "Data": "2026-12-03",
+    "Preço": 6.7
   },
   {
     "Município": "Lagarto",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-24",
-    "Preço": 6.79
+    "Data": "2026-12-03",
+    "Preço": 6.7
   },
   {
     "Município": "Lagarto",
     "Combustível": "GLP",
-    "Data": "2026-11-24",
-    "Preço": 110
+    "Data": "2026-12-03",
+    "Preço": 115
   },
   {
     "Município": "Lagarto",
@@ -836,229 +842,229 @@
   {
     "Município": "Maceio",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-23",
-    "Preço": 7.19
+    "Data": "2026-11-30",
+    "Preço": 7.17
   },
   {
     "Município": "Maceio",
     "Combustível": "Etanol",
-    "Data": "2026-11-23",
+    "Data": "2026-11-30",
     "Preço": 4.87
   },
   {
     "Município": "Maceio",
     "Combustível": "Gasolina",
-    "Data": "2026-11-23",
+    "Data": "2026-11-30",
     "Preço": 6.48
   },
   {
     "Município": "Maceio",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-23",
-    "Preço": 6.69
+    "Data": "2026-11-30",
+    "Preço": 6.48
   },
   {
     "Município": "Maceio",
     "Combustível": "GLP",
-    "Data": "2026-11-26",
-    "Preço": 87.99
+    "Data": "2026-11-30",
+    "Preço": 85.99
   },
   {
     "Município": "Maceio",
     "Combustível": "GNV",
-    "Data": "2026-11-23",
+    "Data": "2026-11-30",
     "Preço": 4.39
   },
   {
     "Município": "Nossa Senhora Do Socorro",
     "Combustível": "Diesel",
-    "Data": "2026-11-24",
-    "Preço": 6.95
+    "Data": "2026-11-30",
+    "Preço": 6.77
   },
   {
     "Município": "Nossa Senhora Do Socorro",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-24",
-    "Preço": 6.98
+    "Data": "2026-11-30",
+    "Preço": 6.77
   },
   {
     "Município": "Nossa Senhora Do Socorro",
     "Combustível": "Etanol",
-    "Data": "2026-11-24",
-    "Preço": 5.2
+    "Data": "2026-11-30",
+    "Preço": 5.1
   },
   {
     "Município": "Nossa Senhora Do Socorro",
     "Combustível": "Gasolina",
-    "Data": "2026-11-24",
-    "Preço": 6.87
+    "Data": "2026-11-30",
+    "Preço": 6.82
   },
   {
     "Município": "Nossa Senhora Do Socorro",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-24",
-    "Preço": 6.99
+    "Data": "2026-11-30",
+    "Preço": 6.87
   },
   {
     "Município": "Nossa Senhora Do Socorro",
     "Combustível": "GLP",
-    "Data": "2026-11-24",
+    "Data": "2026-11-30",
     "Preço": 105
   },
   {
     "Município": "Nossa Senhora Do Socorro",
     "Combustível": "GNV",
-    "Data": "2026-11-23",
+    "Data": "2026-11-30",
     "Preço": 4.75
   },
   {
     "Município": "Palmeira Dos Indios",
     "Combustível": "Diesel",
-    "Data": "2026-11-25",
-    "Preço": 7.65
+    "Data": "2026-12-03",
+    "Preço": 7.19
   },
   {
     "Município": "Palmeira Dos Indios",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-25",
+    "Data": "2026-12-03",
     "Preço": 7.19
   },
   {
     "Município": "Palmeira Dos Indios",
     "Combustível": "Etanol",
-    "Data": "2026-11-25",
-    "Preço": 4.58
+    "Data": "2026-12-03",
+    "Preço": 4.69
   },
   {
     "Município": "Palmeira Dos Indios",
     "Combustível": "Gasolina",
-    "Data": "2026-11-25",
+    "Data": "2026-12-03",
     "Preço": 6.25
   },
   {
     "Município": "Palmeira Dos Indios",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-25",
-    "Preço": 6.35
+    "Data": "2026-12-03",
+    "Preço": 6.25
   },
   {
     "Município": "Palmeira Dos Indios",
     "Combustível": "GLP",
-    "Data": "2026-11-25",
+    "Data": "2026-12-03",
     "Preço": 105
   },
   {
     "Município": "Palmeira Dos Indios",
     "Combustível": "GNV",
-    "Data": "2026-11-25",
+    "Data": "2026-12-03",
     "Preço": 4.94
   },
   {
     "Município": "Paulo Afonso",
     "Combustível": "Diesel",
-    "Data": "2026-11-26",
-    "Preço": 7.37
+    "Data": "2026-12-03",
+    "Preço": 7.07
   },
   {
     "Município": "Paulo Afonso",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-26",
-    "Preço": 7.35
+    "Data": "2026-12-03",
+    "Preço": 7.05
   },
   {
     "Município": "Paulo Afonso",
     "Combustível": "Etanol",
-    "Data": "2026-11-26",
-    "Preço": 4.73
+    "Data": "2026-12-03",
+    "Preço": 4.92
   },
   {
     "Município": "Paulo Afonso",
     "Combustível": "Gasolina",
-    "Data": "2026-11-26",
-    "Preço": 6.44
+    "Data": "2026-12-03",
+    "Preço": 6.32
   },
   {
     "Município": "Paulo Afonso",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-26",
-    "Preço": 6.44
+    "Data": "2026-12-03",
+    "Preço": 6.38
   },
   {
     "Município": "Paulo Afonso",
     "Combustível": "GLP",
-    "Data": "2026-11-26",
+    "Data": "2026-12-03",
     "Preço": 110
   },
   {
     "Município": "Pocoes",
     "Combustível": "Diesel",
-    "Data": "2026-11-25",
-    "Preço": 6.79
+    "Data": "2026-12-02",
+    "Preço": 6.39
   },
   {
     "Município": "Pocoes",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-25",
-    "Preço": 6.85
+    "Data": "2026-12-02",
+    "Preço": 6.39
   },
   {
     "Município": "Pocoes",
     "Combustível": "Etanol",
-    "Data": "2026-11-25",
-    "Preço": 4.38
+    "Data": "2026-12-02",
+    "Preço": 4.37
   },
   {
     "Município": "Pocoes",
     "Combustível": "Gasolina",
-    "Data": "2026-11-25",
-    "Preço": 6.29
+    "Data": "2026-12-02",
+    "Preço": 6.17
   },
   {
     "Município": "Pocoes",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-24",
+    "Data": "2026-12-02",
     "Preço": 6.19
   },
   {
     "Município": "Pocoes",
     "Combustível": "GLP",
-    "Data": "2026-11-25",
+    "Data": "2026-11-30",
     "Preço": 110
   },
   {
     "Município": "Porto Seguro",
     "Combustível": "Diesel",
-    "Data": "2026-11-26",
-    "Preço": 8.58
+    "Data": "2026-12-03",
+    "Preço": 8.09
   },
   {
     "Município": "Porto Seguro",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-26",
-    "Preço": 8.74
+    "Data": "2026-12-03",
+    "Preço": 7.29
   },
   {
     "Município": "Porto Seguro",
     "Combustível": "Etanol",
-    "Data": "2026-11-26",
-    "Preço": 4.79
+    "Data": "2026-12-03",
+    "Preço": 4.49
   },
   {
     "Município": "Porto Seguro",
     "Combustível": "Gasolina",
-    "Data": "2026-11-26",
-    "Preço": 6.69
+    "Data": "2026-12-03",
+    "Preço": 6.59
   },
   {
     "Município": "Porto Seguro",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-26",
-    "Preço": 6.95
+    "Data": "2026-12-03",
+    "Preço": 6.59
   },
   {
     "Município": "Porto Seguro",
     "Combustível": "GLP",
-    "Data": "2026-11-26",
+    "Data": "2026-12-03",
     "Preço": 110
   },
   {
@@ -1070,37 +1076,37 @@
   {
     "Município": "Rio Largo",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-25",
-    "Preço": 7.19
+    "Data": "2026-12-02",
+    "Preço": 7.09
   },
   {
     "Município": "Rio Largo",
     "Combustível": "Etanol",
-    "Data": "2026-11-25",
+    "Data": "2026-12-02",
     "Preço": 4.86
   },
   {
     "Município": "Rio Largo",
     "Combustível": "Gasolina",
-    "Data": "2026-11-25",
+    "Data": "2026-12-02",
     "Preço": 6.46
   },
   {
     "Município": "Rio Largo",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-25",
-    "Preço": 6.59
+    "Data": "2026-12-02",
+    "Preço": 6.57
   },
   {
     "Município": "Rio Largo",
     "Combustível": "GLP",
-    "Data": "2026-11-25",
+    "Data": "2026-12-02",
     "Preço": 100
   },
   {
     "Município": "Rio Largo",
     "Combustível": "GNV",
-    "Data": "2026-11-25",
+    "Data": "2026-12-02",
     "Preço": 4.39
   },
   {
@@ -1112,259 +1118,259 @@
   {
     "Município": "Salvador",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-24",
-    "Preço": 7.09
+    "Data": "2026-12-01",
+    "Preço": 7.39
   },
   {
     "Município": "Salvador",
     "Combustível": "Etanol",
-    "Data": "2026-11-24",
-    "Preço": 4.43
+    "Data": "2026-12-01",
+    "Preço": 4.49
   },
   {
     "Município": "Salvador",
     "Combustível": "Gasolina",
-    "Data": "2026-11-24",
-    "Preço": 6.23
+    "Data": "2026-12-01",
+    "Preço": 5.99
   },
   {
     "Município": "Salvador",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-24",
-    "Preço": 6.54
+    "Data": "2026-12-01",
+    "Preço": 6.24
   },
   {
     "Município": "Salvador",
     "Combustível": "GLP",
-    "Data": "2026-11-26",
+    "Data": "2026-12-03",
     "Preço": 125
   },
   {
     "Município": "Salvador",
     "Combustível": "GNV",
-    "Data": "2026-11-24",
-    "Preço": 4.83
+    "Data": "2026-11-30",
+    "Preço": 4.55
   },
   {
     "Município": "Santo Antonio De Jesus",
     "Combustível": "Diesel",
-    "Data": "2026-11-23",
-    "Preço": 7.14
+    "Data": "2026-12-04",
+    "Preço": 6.57
   },
   {
     "Município": "Santo Antonio De Jesus",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-23",
-    "Preço": 7.17
+    "Data": "2026-12-04",
+    "Preço": 6.59
   },
   {
     "Município": "Santo Antonio De Jesus",
     "Combustível": "Etanol",
-    "Data": "2026-11-23",
+    "Data": "2026-12-04",
     "Preço": 4.89
   },
   {
     "Município": "Santo Antonio De Jesus",
     "Combustível": "Gasolina",
-    "Data": "2026-11-23",
-    "Preço": 6.89
+    "Data": "2026-12-04",
+    "Preço": 6.79
   },
   {
     "Município": "Santo Antonio De Jesus",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-23",
-    "Preço": 6.89
+    "Data": "2026-12-04",
+    "Preço": 6.79
   },
   {
     "Município": "Santo Antonio De Jesus",
     "Combustível": "GLP",
-    "Data": "2026-11-23",
+    "Data": "2026-12-04",
     "Preço": 110
   },
   {
     "Município": "Senhor Do Bonfim",
     "Combustível": "Diesel",
-    "Data": "2026-11-24",
+    "Data": "2026-11-30",
     "Preço": 7.39
   },
   {
     "Município": "Senhor Do Bonfim",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-24",
-    "Preço": 7.49
+    "Data": "2026-11-30",
+    "Preço": 7.47
   },
   {
     "Município": "Senhor Do Bonfim",
     "Combustível": "Etanol",
-    "Data": "2026-11-24",
-    "Preço": 4.59
+    "Data": "2026-11-30",
+    "Preço": 4.49
   },
   {
     "Município": "Senhor Do Bonfim",
     "Combustível": "Gasolina",
-    "Data": "2026-11-24",
-    "Preço": 6.67
+    "Data": "2026-11-30",
+    "Preço": 6.47
   },
   {
     "Município": "Senhor Do Bonfim",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-24",
+    "Data": "2026-11-30",
     "Preço": 6.69
   },
   {
     "Município": "Senhor Do Bonfim",
     "Combustível": "GLP",
-    "Data": "2026-11-24",
+    "Data": "2026-11-30",
     "Preço": 125
   },
   {
     "Município": "Serrinha",
     "Combustível": "Diesel",
-    "Data": "2026-11-25",
-    "Preço": 6.99
+    "Data": "2026-11-30",
+    "Preço": 6.6
   },
   {
     "Município": "Serrinha",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-25",
-    "Preço": 7.1
+    "Data": "2026-11-30",
+    "Preço": 6.68
   },
   {
     "Município": "Serrinha",
     "Combustível": "Etanol",
-    "Data": "2026-11-25",
+    "Data": "2026-11-30",
     "Preço": 4.08
   },
   {
     "Município": "Serrinha",
     "Combustível": "Gasolina",
-    "Data": "2026-11-25",
-    "Preço": 6.54
+    "Data": "2026-11-30",
+    "Preço": 6.39
   },
   {
     "Município": "Serrinha",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-25",
+    "Data": "2026-11-30",
     "Preço": 6.54
   },
   {
     "Município": "Serrinha",
     "Combustível": "GLP",
-    "Data": "2026-11-25",
+    "Data": "2026-11-30",
     "Preço": 110
   },
   {
     "Município": "Teixeira De Freitas",
     "Combustível": "Diesel",
-    "Data": "2026-11-25",
-    "Preço": 6.83
+    "Data": "2026-12-02",
+    "Preço": 6.88
   },
   {
     "Município": "Teixeira De Freitas",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-25",
-    "Preço": 6.89
-  },
-  {
-    "Município": "Teixeira De Freitas",
-    "Combustível": "Etanol",
-    "Data": "2026-11-25",
-    "Preço": 4.69
-  },
-  {
-    "Município": "Teixeira De Freitas",
-    "Combustível": "Gasolina",
-    "Data": "2026-11-25",
-    "Preço": 6.97
-  },
-  {
-    "Município": "Teixeira De Freitas",
-    "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-25",
+    "Data": "2026-12-02",
     "Preço": 6.99
   },
   {
     "Município": "Teixeira De Freitas",
+    "Combustível": "Etanol",
+    "Data": "2026-12-02",
+    "Preço": 4.88
+  },
+  {
+    "Município": "Teixeira De Freitas",
+    "Combustível": "Gasolina",
+    "Data": "2026-12-02",
+    "Preço": 6.39
+  },
+  {
+    "Município": "Teixeira De Freitas",
+    "Combustível": "Gasolina aditivada",
+    "Data": "2026-12-02",
+    "Preço": 6.39
+  },
+  {
+    "Município": "Teixeira De Freitas",
     "Combustível": "GLP",
-    "Data": "2026-11-25",
-    "Preço": 85.99
+    "Data": "2026-12-03",
+    "Preço": 97
   },
   {
     "Município": "Valenca",
     "Combustível": "Diesel",
-    "Data": "2026-11-26",
-    "Preço": 7.09
+    "Data": "2026-12-03",
+    "Preço": 6.89
   },
   {
     "Município": "Valenca",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-26",
-    "Preço": 7.19
+    "Data": "2026-12-03",
+    "Preço": 6.99
   },
   {
     "Município": "Valenca",
     "Combustível": "Etanol",
-    "Data": "2026-11-26",
+    "Data": "2026-12-03",
     "Preço": 4.94
   },
   {
     "Município": "Valenca",
     "Combustível": "Gasolina",
-    "Data": "2026-11-26",
+    "Data": "2026-12-03",
     "Preço": 6.87
   },
   {
     "Município": "Valenca",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-26",
-    "Preço": 7.07
+    "Data": "2026-12-03",
+    "Preço": 6.87
   },
   {
     "Município": "Valenca",
     "Combustível": "GLP",
-    "Data": "2026-11-25",
+    "Data": "2026-12-02",
     "Preço": 120
   },
   {
     "Município": "Vitoria Da Conquista",
     "Combustível": "Diesel",
-    "Data": "2026-11-24",
-    "Preço": 6.89
+    "Data": "2026-11-30",
+    "Preço": 6.69
   },
   {
     "Município": "Vitoria Da Conquista",
     "Combustível": "Diesel S10",
-    "Data": "2026-11-24",
-    "Preço": 6.99
+    "Data": "2026-11-30",
+    "Preço": 6.79
   },
   {
     "Município": "Vitoria Da Conquista",
     "Combustível": "Etanol",
-    "Data": "2026-11-24",
+    "Data": "2026-11-30",
     "Preço": 4.39
   },
   {
     "Município": "Vitoria Da Conquista",
     "Combustível": "Gasolina",
-    "Data": "2026-11-24",
+    "Data": "2026-11-30",
     "Preço": 6.95
   },
   {
     "Município": "Vitoria Da Conquista",
     "Combustível": "Gasolina aditivada",
-    "Data": "2026-11-24",
+    "Data": "2026-11-30",
     "Preço": 6.95
   },
   {
     "Município": "Vitoria Da Conquista",
     "Combustível": "GLP",
-    "Data": "2026-11-24",
-    "Preço": 125
+    "Data": "2026-11-30",
+    "Preço": 114
   },
   {
     "Município": "Vitoria Da Conquista",
     "Combustível": "GNV",
-    "Data": "2026-11-23",
+    "Data": "2026-11-30",
     "Preço": 6.49
   }
 ]
